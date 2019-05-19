@@ -1,4 +1,4 @@
-### 如何在Python中從頭開始構建自己的神經網絡([原文網址](https://towardsdatascience.com/how-to-build-your-own-neural-network-from-scratch-in-python-68998a08e4f6))
+### 如何在Python中從頭開始構建自己的神經網絡([原文網址](https://towardsdatascience.com/how-to-build-your-own-neural-network-from-scratch-in-python-68998a08e4f6), 翻譯: [BEN](https://github.com/benhandsome))
 
 > When I wrote this article a year ago, I did not expect it to be this popular. Since then, this article has been viewed more than 450,000 times, with more than 30,000 claps.It has also made it to the front page of Google, and it is among the first few search results for ‘Neural Network’. Many of you have reached out to me, and I am deeply humbled by the impact of this article on your learning journey.
 > 當我一年前寫這篇文章時，我沒想到它會受歡迎。從那以後，這篇文章被觀看超過45萬次，超過30,000次拍手。它也進入了google的頭版，它是“神經網絡”的首批搜索結果之一。你們中的許多人已經聯繫過我，我對這篇文章對你們學習歷程的影響深感謙卑。
